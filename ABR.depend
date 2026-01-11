@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1766871185 source:c:\users\hp\desktop\codeblocks\abr\main.c
+	<stdio.h>
+	<stdlib.h>
+	"ABR.h"
+
+1766871148 c:\users\hp\desktop\codeblocks\abr\abr.h
+
